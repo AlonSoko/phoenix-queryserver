@@ -18,4 +18,5 @@
 #
 protobuf>=3.0.0
 requests
-requests-gssapi
+requests-gssapi; sys_platform != "win32" or python_version < "3.9"
+pyspnego>=0.13.0; sys_platform == "win32" and python_version >= "3.9"
